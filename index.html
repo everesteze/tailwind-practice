@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <h1 class="text-5xl text-red-500 text-2xl" >
+        my first tailwind  
+    </h1>
+
+    <div class="bg-blue-700 py-10 px-6 w-17/20 max-w-60 mx-auto h-40 overflow-auto hover:bg-black hover:translate-y-2 transition-all duration-100 rounded-3xl shadow-2xl hover:scale-80 hover:rotate-25">
+        <h1 class="font-bold uppercase text-white">
+            heading text
+        </h1>
+        <p class="text-xs text-white/50">Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus, neque.</p>
+        <button class="bg-amber-800 hover:text-blue-700"> Click Here
+        </button>
+    </div>
+
+    <div class="bg-blue-800 py-12 px-6">
+        <h2 class="font-extrabold uppercase text-white group-hover:text-red-400 ">
+         Second heading</h2>
+
+         <button class="bg-amber-800 hover:text-blue-700">Click Here</button>
+    </div>
+    <div class="border py-12 px-6 m-4" group>
+        <h2> Third Heading</h2>
+
+        <p class="hidden group-hover:block"> Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nulla magni, possimus, minus dolorem saepe beatae tempora ipsam pariatur, maxime asperiores aperiam? Laborum ver.</p>       
+    </div>
+
+    <section class="bg-red-500 min-h-60 py-16 px-4 group/parent">
+
+        <div class="grid grid-cols-3 gap-4 py-10 px-4 border-2 border-white group/child">
+
+            <div class="bg-white/80 text-black h-40 group-hover/parent:bg-blue-500 group-hover/parent:text-white">1</div>
+
+            <div class="bg-white/80 text-black max-h-40 group-hover/child:bg-amber-500">2</div>
+
+            <div class="bg-white/80 text-black h-40 ">3</div>          
+        </div>
+    </section>
+    <button class="bg-blue-700 text-white w-8 h-8 rounded-full fixed right-2 bottom-6 z-3 shadow-xl shadow-amber-100/5 border border-white animate-bounce"> 
+        <i class="fa-solid fa-angle-up"></i>
+    </button>
+
+    <div class="w-16 h-16 bg-green-500"></div>
+  
+    
+    <div class="my-16 w-full bg-blue-700 text-black py-8 grid grid-cols-3 gap-4">
+
+        <div class="bg-yellow-400 h-40 flex justify-center items-center">1</div>
+
+        <div class="bg-yellow-400 h-40  flex justify-center items-center">2</div>
+
+        <div class="bg-yellow-400 h-40  flex justify-center items-center">3</div>
+    </div>
+
+
+     <div class="my-16 w-full bg-blue-500 text-black gap-4 py-8 grid grid-cols-3">
+        
+        <div class="bg-yellow-400 h-40  flex justify-center items-center">1</div>
+
+        <div class="bg-yellow-400 h-40 flex justify-center items-center">2</div>
+
+        <div class="bg-yellow-400 h-40 flex justify-center items-center">3</div>
+    </div>
+
+    <div class="my-16 w-full grid grid-cols-3 grid-rows-3 gap-3 ">
+
+        <div class="bg-blue-400  col-start-2 col-end-4 row-start-3 row-end-4">1</div>
+
+        <div class="bg-blue-400 col-start-2 col-end-3 row-start-2 row-end-3">2</div>
+
+        <div class="bg-blue-400 col-start-3 col-end-4 row-start-1 row-end-3">3</div>
+
+        <div class="bg-blue-400 col-start-1 col-end-3 row-start-1 row-end-2">4</div>
+
+        <div class="bg-blue-400 col-start-1 col-end-2 row-start-2 row-4">5</div>
+    </div>
+
+
+
+</body>
+</html>
